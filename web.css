@@ -1,0 +1,279 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f8ff;
+  color: #333;
+  margin: 0;
+  padding: 0 20px;
+}
+
+header {
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 35px 10px;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.8em;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.12);
+  padding: 40px 50px;
+  line-height: 1.7;
+}
+
+section {
+  margin-bottom: 35px;
+}
+
+h2 {
+  color: #2e7d32;
+  border-bottom: 3px solid #4caf50;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  font-size: 2em;
+}
+
+h3 {
+  color: #388e3c;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.1em;
+  margin-bottom: 15px;
+}
+
+ul, ol {
+  font-size: 1.05em;
+  margin-left: 25px;
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 22px 10px;
+  background-color: #4caf50;
+  color: white;
+  margin-top: 50px;
+  font-weight: 600;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+}
+
+.contact-info {
+  font-style: italic;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Background gradient for the whole page */
+body {
+  background: linear-gradient(135deg, lawngreen, lightseagreen 50%, lightseablue);
+  color: #1a1a1a;
+}
+
+/* Header with gradient background */
+header {
+  background: linear-gradient(90deg, lawngreen, lightseablue);
+  color: white;
+  box-shadow: 0 4px 12px rgba(50, 120, 60, 0.6);
+}
+
+/* Section headings with gradient text */
+h2 {
+  background: -webkit-linear-gradient(45deg, lawngreen, lightseablue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+  border-bottom-color: transparent; /* remove border color to avoid clash */
+  margin-bottom: 20px;
+}
+
+/* Highlight certain paragraphs with a gradient border and subtle background */
+section p.highlight {
+  background: linear-gradient(to right, lightseagreen, lightseablue);
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: 4px solid lawngreen;
+  color: #003300;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(144, 238, 144, 0.4);
+}
+
+/* Buttons or links (if added later) */
+a.button, nav a {
+  background: linear-gradient(120deg, lawngreen, lightseablue);
+  color: white !important;
+  padding: 10px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 3px 8px rgba(0, 128, 128, 0.5);
+  transition: background 0.4s ease;
+}
+
+a.button:hover, nav a:hover {
+  background: linear-gradient(120deg, lightseablue, lawngreen);
+  box-shadow: 0 5px 15px rgba(50, 205, 50, 0.7);
+}
+
+/* Footer with gradient background */
+footer {
+  background: linear-gradient(90deg, lightseablue, lawngreen);
+  color: white;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  box-shadow: 0 -4px 12px rgba(50, 120, 60, 0.7);
+}
+
+/* Add subtle box shadows to sections */
+section {
+  box-shadow: 0 6px 12px rgba(173, 255, 47, 0.3);
+  padding: 25px 30px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* Style lists with colored bullet points */
+ul li::marker {
+  color: lawngreen;
+  font-weight: bold;
+}
+ol li::marker {
+  color: lightseablue;
+  font-weight: bold;
+}
+
+/* Add accent color for strong tags */
+strong {
+  color: lawngreen;
+}
+/* Background with layered linear gradients and subtle nature images */
+body {
+  background: 
+    linear-gradient(
+      to bottom right, 
+      rgba(124, 252, 0, 0.7),   /* lawngreen translucent */
+      rgba(135, 206, 250, 0.65) /* lightseablue translucent */
+    ),
+    url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80') no-repeat center top,
+    url('https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1350&q=80') no-repeat right bottom;
+  background-size: cover, contain, contain;
+  color: #014421; /* deep forest green */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0 25px;
+  min-height: 100vh;
+}
+
+/* Header with stronger green gradient */
+header {
+  background: linear-gradient(90deg, #7CFC00, #66CDAA); /* lawngreen to medium aquamarine */
+  color: #003300;
+  text-align: center;
+  padding: 40px 10px;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 5px 15px rgba(0, 70, 0, 0.5);
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Main container with a semi-transparent white background */
+main {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 25px;
+  max-width: 950px;
+  margin: 50px auto 70px auto;
+  padding: 45px 60px;
+  box-shadow: 0 10px 30px rgba(50, 200, 50, 0.3);
+}
+
+/* Section styling with subtle shadow and gradient border */
+section {
+  background: linear-gradient(to right, #d0f0c0, #cff4f9);
+  border: 3px solid #7CFC00;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  padding: 30px 25px;
+  box-shadow: 0 6px 15px rgba(100, 180, 100, 0.3);
+}
+
+/* Section headings gradient text */
+h2 {
+  font-size: 2.4em;
+  background: linear-gradient(45deg, #556b2f, #20b2aa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #7CFC00;
+  padding-bottom: 12px;
+}
+
+/* Sub-headings styling */
+h3 {
+  font-size: 1.7em;
+  color: #2c662d;
+  margin-top: 18px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+/* Paragraphs with dark green text */
+p {
+  font-size: 1.12em;
+  color: #145214;
+  line-height: 1.75;
+  margin-bottom: 18px;
+  font-weight: 600;
+  letter-spacing: 0.02em;  
+}
+
+/* Lists with custom colored bullets and numbers */
+ul li::marker {
+  color: #32cd32;  /* lime green */
+  font-weight: 700;
+}
+ol li::marker {
+  color: #20b2aa;  /* lightseablue */
+  font-weight: 700;
+}
+
+/* Footer with multi-color gradient and shadow */
+footer {
+  background: linear-gradient(90deg, #32cd32, #20b2aa, #30e3ca);
+  color: #003300;
+  text-align: center;
+  padding: 22px 15px;
+  font-weight: 700;
+  font-size: 1.05em;
+  border-radius: 25px 25px 0 0;
+  box-shadow: 0 -5px 20px rgba(30, 180, 40, 0.6);
+  letter-spacing: 0.08em;
+}
+
+/* Emphasize important text */
+strong {
+  color: #228b22; /* forest green */
+  font-weight: 800;
+}
+
+/* Highlight important paragraphs with border and background */
+p.highlight {
+  background: #e0f8db;
+  border-left: 8px solid #32cd32;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 7px rgba(100, 190, 100, 0.3);
+  color: #155f11;
+}
